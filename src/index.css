@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@font-face {
+    font-family: 'Sweetie Bubble Gum Regular';
+    font-style: normal;
+    font-weight: normal;
+    src: url('/fonts/SweetieBubbleGum-Regular.woff') format('woff');
+}
+
+@layer utilities {
+  .bubble-gum {
+    font-family: 'Sweetie Bubble Gum Regular', sans-serif;
+  }
+}
